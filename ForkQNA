@@ -2,6 +2,16 @@ Fork Q&A Task:
 --------------
 - Questions
 1. What is a fork in GitHub?
+Answer: Fork is an own copy of someone else's project.
+
 2. What is the purpose of forking a repository?
-3. When should you use a fork instead of a branch?
+Answer: 1) Experiment safely
+        2) Learning from real time projects
+        3) Contributing to someone else / Maintaining our own version
+
+3. When should you use a fork?
+Answer: We go for fork, when we need an own copy of a repo, and not just a branch.
+
 4. What is the difference between fork and clone?
+Answer: Fork - Copies a repo on Github.
+        Clone - Copies a repo to our Computer.
