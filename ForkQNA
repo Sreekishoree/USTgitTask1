@@ -1,8 +1,7 @@
 Fork Q&A Task:
 --------------
 - Questions
-
-1. What is Git?
-2. What is a repository?
-3. What is a fork in GitHub?
-4. What is a pull request?
+1. What is a fork in GitHub?
+2. What is the purpose of forking a repository?
+3. When should you use a fork instead of a branch?
+4. What is the difference between fork and clone?
